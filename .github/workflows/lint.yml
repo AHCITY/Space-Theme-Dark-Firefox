@@ -1,0 +1,12 @@
+name: lint
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build.py
+      - run: npx -y web-ext@8.10.0 lint --source-dir dist/stardrift --warnings-as-errors
+      - run: npx -y web-ext@8.10.0 lint --source-dir dist/stardrift-lite --warnings-as-errors

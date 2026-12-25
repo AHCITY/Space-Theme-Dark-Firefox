@@ -3,9 +3,10 @@
 import json, pathlib, shutil, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION = "1.0.2"
+VERSION = "1.1.0"
 # Colors come from the original Dark Space manifest. Only tab_selected (0.10 -> 0.13)
-# and tab_line (0.05 -> 0.14) are changed.
+# tab_line (0.05 -> 0.14), toolbar_field_border_focus (#303030 -> #505050) and
+# toolbar_vertical_separator (0.06 -> 0.16) are changed.
 COLORS = {
     "button_background_active": "#333333",
     "button_background_hover": "#282828",
@@ -35,20 +36,20 @@ COLORS = {
     "toolbar_bottom_separator": "#101010",
     "toolbar_field": "#000000",
     "toolbar_field_border": "transparent",
-    "toolbar_field_border_focus": "#303030",
+    "toolbar_field_border_focus": "#505050",
     "toolbar_field_focus": "#111111",
     "toolbar_field_highlight": "#333333",
     "toolbar_field_highlight_text": "white",
     "toolbar_field_text": "rgba(255, 255, 255, 0.8)",
     "toolbar_field_text_focus": "white",
     "toolbar_top_separator": "rgba(18, 18, 18, 0.0)",
-    "toolbar_vertical_separator": "rgba(255, 255, 255, 0.06)"
+    "toolbar_vertical_separator": "rgba(255, 255, 255, 0.16)"
 }
 
 EDITIONS = {
-    "stardrift": ("Stardrift", "stardrift@arslan.themes", "img/stars.png",
+    "stardrift": ("Stardrift Dark", "stardrift@arslan.themes", "img/stars.png",
                   "A readable dark theme with a slowly drifting starfield."),
-    "stardrift-lite": ("Stardrift Lite", "stardrift-lite@arslan.themes", "img/stars-still.png",
+    "stardrift-lite": ("Stardrift Dark Lite", "stardrift-lite@arslan.themes", "img/stars-still.png",
                        "A readable dark theme with a still starfield. No animation."),
 }
 

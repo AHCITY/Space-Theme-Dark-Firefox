@@ -1,9 +1,9 @@
 # Credits
 
 ## Original developer
-Stardrift is based on [Dark Space](https://github.com/nicoth-in/Dark-Space-Theme)
+Stardrift Dark is based on [Dark Space](https://github.com/nicoth-in/Dark-Space-Theme)
 by **Artyom Polyanskiy**. Its interface colors are copied from that theme, with
-two small active tab changes. The original repository has no license file, so
+small visibility changes (active tab, separators, address bar focus). The original repository has no license file, so
 those color values are not covered by this project’s MIT license. Stardrift is
 not affiliated with or endorsed by him.
 
